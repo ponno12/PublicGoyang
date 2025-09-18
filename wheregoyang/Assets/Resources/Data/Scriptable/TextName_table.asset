@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4db4c108e4a3af499cd388aaf096c48, type: 3}
+  m_Name: TextName_table
+  m_EditorClassIdentifier: 
+  _NameSOItems:
+  - _Text_id: 1
+    _Text_kr: "\uAC80\uC815"
+    _Text_eng: Black
+  - _Text_id: 2
+    _Text_kr: "\uCE58\uC988"
+    _Text_eng: Cheese
+  - _Text_id: 3
+    _Text_kr: "\uACE0\uB4F1 \uD0DC\uBE44"
+    _Text_eng: Mackerel
+  - _Text_id: 4
+    _Text_kr: "\uD131\uC2DC\uB3C4"
+    _Text_eng: Tuxedo
+  - _Text_id: 5
+    _Text_kr: "\uC624\uB4DC\uC544\uC774 \uD558\uC591"
+    _Text_eng: Odd-eye White
+  - _Text_id: 6
+    _Text_kr: "\uB7EC\uC2DC\uC548 \uBE14\uB8E8"
+    _Text_eng: Russian Blue
+  - _Text_id: 7
+    _Text_kr: "\uC0F4"
+    _Text_eng: Siamese
+  - _Text_id: 8
+    _Text_kr: "\uD68C\uC0C9 \uD3F4\uB4DC"
+    _Text_eng: Gray Folded
+  - _Text_id: 9
+    _Text_kr: "\uC5D1\uC8E0\uD2F1"
+    _Text_eng: Exotic
+  - _Text_id: 10
+    _Text_kr: "\uBCA0\uC774\uC9C0 \uD3F4\uB4DC"
+    _Text_eng: Beige Folded
+  - _Text_id: 11
+    _Text_kr: "\uC624\uB4DC\uC544\uC774 \uD398\uB974\uC2DC\uC548"
+    _Text_eng: Odd-eye Persian
+  - _Text_id: 12
+    _Text_kr: "\uD398\uB974\uC2DC\uC548"
+    _Text_eng: Persian
+  - _Text_id: 13
+    _Text_kr: "\uC2A4\uD551\uD06C\uC2A4"
+    _Text_eng: Sphinx
+  - _Text_id: 14
+    _Text_kr: "\uBC45\uAC08"
+    _Text_eng: Bangal
+  - _Text_id: 15
+    _Text_kr: "\uC2A4\uB178\uC6B0 \uBC45\uAC08"
+    _Text_eng: Snow Bangal
+  - _Text_id: 21
+    _Text_kr: "\uACF5\uACA9\uB825"
+    _Text_eng: ATK
+  - _Text_id: 22
+    _Text_kr: "\uACF5\uACA9\uC18D\uB3C4"
+    _Text_eng: RATE
+  - _Text_id: 23
+    _Text_kr: "\uACF5\uACA9\uAC70\uB9AC"
+    _Text_eng: METER
+  - _Text_id: 24
+    _Text_kr: "\uC0C1\uC810"
+    _Text_eng: Shop
+  - _Text_id: 25
+    _Text_kr: "\uB3C4\uAC10"
+    _Text_eng: Codex
+  - _Text_id: 31
+    _Text_kr: "\uC0C8\uB85C\uC6B4 \uACE0\uC591\uC774"
+    _Text_eng: New Cat
+  - _Text_id: 32
+    _Text_kr: "\uB808\uBCA8 \uC644\uB8CC"
+    _Text_eng: Level Complete
+  - _Text_id: 33
+    _Text_kr: "\uBD80\uD65C"
+    _Text_eng: Revive
+  - _Text_id: 34
+    _Text_kr: "\uAE34\uAE09 \uC81C\uC548"
+    _Text_eng: Quick offer
+  - _Text_id: 35
+    _Text_kr: "\uC5C5\uADF8\uB808\uC774\uB4DC"
+    _Text_eng: Upgrade
+  - _Text_id: 36
+    _Text_kr: "\uAD1C\uCC2E\uC544\uC694"
+    _Text_eng: No Thanks
+  - _Text_id: 101
+    _Text_kr: "\uAD11\uACE0 \uC5C6\uB294 \uD50C\uB808\uC774"
+    _Text_eng: No ads
+  - _Text_id: 102
+    _Text_kr: "\uAD11\uACE0 \uC5C6\uB294 \uD50C\uB808\uC774 24\uC2DC\uAC04"
+    _Text_eng: No ads (24h)
+  - _Text_id: 103
+    _Text_kr: "\uACE0\uB4F1\uC5B4 5000\uAC1C"
+    _Text_eng: Fish 5000ea
+  - _Text_id: 104
+    _Text_kr: "\uD328\uD0A4\uC9C0"
+    _Text_eng: Package
+  - _Text_id: 105
+    _Text_kr: "\uC2A4\uD0C0\uD130 \uD328\uD0A4\uC9C0"
+    _Text_eng: Starter Package
+  - _Text_id: 201
+    _Text_kr: "\uC0C8\uB85C\uC6B4 \uACE0\uC591\uC774"
+    _Text_eng: New Cat
+  - _Text_id: 202
+    _Text_kr: "\uB808\uBCA8 \uC644\uB8CC"
+    _Text_eng: Level Complete
+  - _Text_id: 203
+    _Text_kr: "\uBD80\uD65C"
+    _Text_eng: Revive
+  - _Text_id: 204
+    _Text_kr: "\uAE34\uAE09 \uC81C\uC548"
+    _Text_eng: Quick offer
+  - _Text_id: 205
+    _Text_kr: "\uC5C5\uADF8\uB808\uC774\uB4DC"
+    _Text_eng: Upgrade
+  - _Text_id: 206
+    _Text_kr: "\uAD1C\uCC2E\uC544\uC694"
+    _Text_eng: No Thanks
+  - _Text_id: 207
+    _Text_kr: "\uAD11\uACE0 \uC5C6\uB294 \uD50C\uB808\uC774"
+    _Text_eng: No Ads
+  - _Text_id: 208
+    _Text_kr: "\uAD11\uACE0 \uC5C6\uB294 \uD50C\uB808\uC774 24\uC2DC\uAC04"
+    _Text_eng: No Ads (24h)
+  - _Text_id: 209
+    _Text_kr: "\uACE0\uB4F1\uC5B4 5000\uAC1C"
+    _Text_eng: Fish 5000ea
+  - _Text_id: 210
+    _Text_kr: "\uD328\uD0A4\uC9C0(\uAD11\uACE0\uC81C\uAC70, 5000\uCE90\uC2DC, \uD53C\uC2A4\uD55C\uD310)"
+    _Text_eng: 'Package
+
+      (Adremove+5000 cash+Merge piece)'
+  - _Text_id: 211
+    _Text_kr: "\uC2A4\uD0C0\uD130 \uD328\uD0A4\uC9C0"
+    _Text_eng: Starter Package
+  - _Text_id: 212
+    _Text_kr: "\uD53C\uC2A4 \uD55C\uD310"
+    _Text_eng: One Plate of Piece
+  - _Text_id: 213
+    _Text_kr: "\uAD6C\uB9E4"
+    _Text_eng: Purchase
+  - _Text_id: 301
+    _Text_kr: 5730
+    _Text_eng: 4.99
+  - _Text_id: 302
+    _Text_kr: 1500
+    _Text_eng: 0.99
+  - _Text_id: 303
+    _Text_kr: 8120
+    _Text_eng: 6.99
+  - _Text_id: 304
+    _Text_kr: 3000
+    _Text_eng: 1.99

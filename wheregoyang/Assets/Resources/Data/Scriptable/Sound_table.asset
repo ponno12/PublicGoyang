@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fcea57dd5edace44b41fa270200539b, type: 3}
+  m_Name: Sound_table
+  m_EditorClassIdentifier: 
+  _SoundSOItems:
+  - _Id: 10001
+    _Sound_name: yu_bgm_stage_01
+  - _Id: 20001
+    _Sound_name: ui_btn_click_01
+  - _Id: 30001
+    _Sound_name: yu_sfx_character_hurt
+  - _Id: 30002
+    _Sound_name: yu_sfx_evolve_01
+  - _Id: 30003
+    _Sound_name: yu_sfx_evolve_02
+  - _Id: 30004
+    _Sound_name: yu_sfx_projectile_shoot
+  - _Id: 30005
+    _Sound_name: yu_sfx_projectile_hit
+  - _Id: 30006
+    _Sound_name: yu_sfx_get_money
+  - _Id: 30007
+    _Sound_name: yu_sfx_new_piece
+  - _Id: 30008
+    _Sound_name: yu_sfx_merge_01
+  - _Id: 30009
+    _Sound_name: yu_sfx_merge_02
+  - _Id: 30010
+    _Sound_name: yu_sfx_quickoffer_popup
+  - _Id: 30011
+    _Sound_name: yu_sfx_slot_equip

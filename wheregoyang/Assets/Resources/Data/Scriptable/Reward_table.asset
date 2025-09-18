@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 113f0fb8ff0ac9c488786db07d0ae2ab, type: 3}
+  m_Name: Reward_table
+  m_EditorClassIdentifier: 
+  _RewardSOItems:
+  - _Id: 101
+    _Reward_category: 1
+    _Reward_item: 10
+    _Reward_package: 0
+    _Reward_value: 5000
+    _Reward_prefab: reward_money
+  - _Id: 102
+    _Reward_category: 1
+    _Reward_item: 10
+    _Reward_package: 0
+    _Reward_value: 500
+    _Reward_prefab: reward_money
+  - _Id: 201
+    _Reward_category: 2
+    _Reward_item: 20
+    _Reward_package: 0
+    _Reward_value: 0.2
+    _Reward_prefab: reward_stat
+  - _Id: 202
+    _Reward_category: 2
+    _Reward_item: 21
+    _Reward_package: 0
+    _Reward_value: 0.2
+    _Reward_prefab: reward_stat_ATK
+  - _Id: 203
+    _Reward_category: 2
+    _Reward_item: 22
+    _Reward_package: 0
+    _Reward_value: 0.2
+    _Reward_prefab: reward_stat_RATE
+  - _Id: 204
+    _Reward_category: 2
+    _Reward_item: 23
+    _Reward_package: 0
+    _Reward_value: 0.2
+    _Reward_prefab: reward_stat_RANGE
+  - _Id: 301
+    _Reward_category: 3
+    _Reward_item: 30
+    _Reward_package: 0
+    _Reward_value: 1
+    _Reward_prefab: reward_revive
+  - _Id: 401
+    _Reward_category: 4
+    _Reward_item: 7
+    _Reward_package: 0
+    _Reward_value: 1
+    _Reward_prefab: reward_piece_one
+  - _Id: 402
+    _Reward_category: 4
+    _Reward_item: 2
+    _Reward_package: 0
+    _Reward_value: 9
+    _Reward_prefab: reward_piece_plate
+  - _Id: 501
+    _Reward_category: 5
+    _Reward_item: 50
+    _Reward_package: 0
+    _Reward_value: 1
+    _Reward_prefab: reward_no_ads
+  - _Id: 601
+    _Reward_category: 6
+    _Reward_item: 0
+    _Reward_package: 1
+    _Reward_value: 1
+    _Reward_prefab: reward_package
+  _PackagegroupItems:
+  - _Group_id: 1
+    _Reward_id: 101
+  - _Group_id: 1
+    _Reward_id: 402
+  - _Group_id: 1
+    _Reward_id: 501

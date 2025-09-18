@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: e1bc159ccfd53e14bb6f2d7873f59d04
+  m_SerializeEntries:
+  - m_GUID: 23bb38ca3c3e1fe4786b15a6043d6c86
+    m_Address: Fx_character_evolve_01
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbddd27b9225a584b9650d9078a6b2c8
+    m_Address: Fx_get_coin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2097121c7fdfe734e8cf0b96fd2ee7a8
+    m_Address: Fx_merge_explosion
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8903dd2931cf4b24a92ee965d9c68e85
+    m_Address: Fx_piece_merge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9dd842adbd48e704dbe77028b9d7138b
+    m_Address: Fx_character_mini_evolve
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82b04d3da90f78248908d624058f132f
+    m_Address: CFX2_SparksHit_B Sphere Variant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cd1888221d9bbe64eb4907a8cf389cc1
+    m_Address: CFX3_Hit_Misc_B_Gravity Variant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e945eafe4fa78c4da3de0076eb76d56
+    m_Address: CFX4 Sparks Explosion B Variant
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8468a4e013d7e31409a568b8d389c31b
+    m_Address: Fx_character_evolve
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a98dd53f18d42eb429c4968ed302b4a9
+    m_Address: Fx_evolve_powerup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38195100633e3174488d11ba4efabca0
+    m_Address: Fx_gage_max
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 64a17dc6eb0441549b0ead1f4f455269
+    m_Address: Fx_new_cat_celebration
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a65dcbf836b9b143a769811a5848674
+    m_Address: Fx_powerup
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 29a112a21ff51024d825b926384f2719
+    m_Address: Fx_target_hit
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - PreLoad
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 82d65c8ba4e94fe40bf90f2ebbb114cb, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: c2f2336a25046a348bdcf174c9c0cea5, type: 2}
+    - {fileID: 11400000, guid: 5cfa13d7020552145b146cc4c949f379, type: 2}

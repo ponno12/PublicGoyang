@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e7562c05717e5540b55358493059a61, type: 3}
+  m_Name: Shop_table
+  m_EditorClassIdentifier: 
+  _ShopSOItems:
+  - _Id: 1
+    _Exclusive_text: 207
+    _Exclusive_item: 501
+    _Item_value: 1
+    _Price_type: 1
+    _Item_price: 301
+    _Item_icon: shop_no_ads_01
+  - _Id: 2
+    _Exclusive_text: 209
+    _Exclusive_item: 101
+    _Item_value: 1
+    _Price_type: 1
+    _Item_price: 302
+    _Item_icon: rewardmoneyicon_01
+  - _Id: 3
+    _Exclusive_text: 210
+    _Exclusive_item: 601
+    _Item_value: 1
+    _Price_type: 1
+    _Item_price: 303
+    _Item_icon: shop_package_01
+  - _Id: 4
+    _Exclusive_text: 212
+    _Exclusive_item: 402
+    _Item_value: 1
+    _Price_type: 1
+    _Item_price: 304
+    _Item_icon: rewardmergeicon_01

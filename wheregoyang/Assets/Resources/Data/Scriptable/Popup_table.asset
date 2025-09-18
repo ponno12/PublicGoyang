@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4904e5ee3ec1cba44bdad9dbde5ce2a4, type: 3}
+  m_Name: Popup_table
+  m_EditorClassIdentifier: 
+  _PopupSOItems:
+  - _Popup_id: 101
+    _Popup_type: 1
+    _Reward_prefab: UI_CatRewardPopup
+    _Reward_id: 0
+  - _Popup_id: 102
+    _Popup_type: 1
+    _Reward_prefab: UI_CashRewardPopup
+    _Reward_id: 20
+  - _Popup_id: 103
+    _Popup_type: 1
+    _Reward_prefab: UI_UpgradePopup
+    _Reward_id: 0
+  - _Popup_id: 201
+    _Popup_type: 2
+    _Reward_prefab: UI_RevivePopup
+    _Reward_id: 30
+  - _Popup_id: 301
+    _Popup_type: 3
+    _Reward_prefab: UI_CashMotivePopup
+    _Reward_id: 10

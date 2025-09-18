@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c3378aca0f0d3340b221cb8d898130d, type: 3}
+  m_Name: Parts_table
+  m_EditorClassIdentifier: 
+  _PartsSOItems:
+  - _Id: 101
+    _Parts_type: 1
+    _Parts_level: 1
+    _Parts_rate: 0.2
+    _Parts_range: 0.1
+    _Parts_prefab: Cat_parts_01_01
+  - _Id: 102
+    _Parts_type: 1
+    _Parts_level: 2
+    _Parts_rate: 0.2
+    _Parts_range: 0.2
+    _Parts_prefab: Cat_parts_01_02
+  - _Id: 103
+    _Parts_type: 1
+    _Parts_level: 3
+    _Parts_rate: 0.2
+    _Parts_range: 0.3
+    _Parts_prefab: Cat_parts_01_03
+  - _Id: 104
+    _Parts_type: 1
+    _Parts_level: 4
+    _Parts_rate: 0.2
+    _Parts_range: 0.4
+    _Parts_prefab: Cat_parts_01_04
+  - _Id: 105
+    _Parts_type: 1
+    _Parts_level: 5
+    _Parts_rate: 0.2
+    _Parts_range: 0.5
+    _Parts_prefab: Cat_parts_01_05
+  - _Id: 106
+    _Parts_type: 1
+    _Parts_level: 6
+    _Parts_rate: 0.2
+    _Parts_range: 0.6
+    _Parts_prefab: Cat_parts_01_06
+  - _Id: 107
+    _Parts_type: 1
+    _Parts_level: 7
+    _Parts_rate: 0.2
+    _Parts_range: 0.7
+    _Parts_prefab: Cat_parts_01_07
+  - _Id: 108
+    _Parts_type: 1
+    _Parts_level: 8
+    _Parts_rate: 0.2
+    _Parts_range: 0.8
+    _Parts_prefab: Cat_parts_01_08
+  - _Id: 201
+    _Parts_type: 2
+    _Parts_level: 1
+    _Parts_rate: 0.2
+    _Parts_range: 0.1
+    _Parts_prefab: Cat_parts_02_01
+  - _Id: 202
+    _Parts_type: 2
+    _Parts_level: 2
+    _Parts_rate: 0.2
+    _Parts_range: 0.15
+    _Parts_prefab: Cat_parts_02_02
+  - _Id: 203
+    _Parts_type: 2
+    _Parts_level: 3
+    _Parts_rate: 0.2
+    _Parts_range: 0.2
+    _Parts_prefab: Cat_parts_02_03
+  - _Id: 204
+    _Parts_type: 2
+    _Parts_level: 4
+    _Parts_rate: 0.2
+    _Parts_range: 0.25
+    _Parts_prefab: Cat_parts_02_04
+  - _Id: 205
+    _Parts_type: 2
+    _Parts_level: 5
+    _Parts_rate: 0.2
+    _Parts_range: 0.3
+    _Parts_prefab: Cat_parts_02_05
+  - _Id: 206
+    _Parts_type: 2
+    _Parts_level: 6
+    _Parts_rate: 0.2
+    _Parts_range: 0.35
+    _Parts_prefab: Cat_parts_02_06
+  - _Id: 207
+    _Parts_type: 2
+    _Parts_level: 7
+    _Parts_rate: 0.2
+    _Parts_range: 0.4
+    _Parts_prefab: Cat_parts_02_07
+  - _Id: 208
+    _Parts_type: 2
+    _Parts_level: 8
+    _Parts_rate: 0.2
+    _Parts_range: 0.45
+    _Parts_prefab: Cat_parts_02_08
+  - _Id: 301
+    _Parts_type: 3
+    _Parts_level: 1
+    _Parts_rate: 0.2
+    _Parts_range: 0.1
+    _Parts_prefab: Cat_parts_03_01
+  - _Id: 302
+    _Parts_type: 3
+    _Parts_level: 2
+    _Parts_rate: 0.2
+    _Parts_range: 0.2
+    _Parts_prefab: Cat_parts_03_02
+  - _Id: 303
+    _Parts_type: 3
+    _Parts_level: 3
+    _Parts_rate: 0.2
+    _Parts_range: 0.3
+    _Parts_prefab: Cat_parts_03_03
+  - _Id: 304
+    _Parts_type: 3
+    _Parts_level: 4
+    _Parts_rate: 0.2
+    _Parts_range: 0.4
+    _Parts_prefab: Cat_parts_03_04
+  - _Id: 305
+    _Parts_type: 3
+    _Parts_level: 5
+    _Parts_rate: 0.2
+    _Parts_range: 0.5
+    _Parts_prefab: Cat_parts_03_05
+  - _Id: 306
+    _Parts_type: 3
+    _Parts_level: 6
+    _Parts_rate: 0.2
+    _Parts_range: 0.6
+    _Parts_prefab: Cat_parts_03_06
+  - _Id: 307
+    _Parts_type: 3
+    _Parts_level: 7
+    _Parts_rate: 0.2
+    _Parts_range: 0.7
+    _Parts_prefab: Cat_parts_03_07
+  - _Id: 308
+    _Parts_type: 3
+    _Parts_level: 8
+    _Parts_rate: 0.2
+    _Parts_range: 0.8
+    _Parts_prefab: Cat_parts_03_08

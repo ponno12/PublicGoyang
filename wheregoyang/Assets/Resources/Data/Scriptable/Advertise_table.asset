@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474c2b7fb6b246349baa3bea3cfbc879, type: 3}
+  m_Name: Advertise_table
+  m_EditorClassIdentifier: 
+  _AdTypeItems:
+  - _Group_id: 1
+    _Name: group_One
+    _Members: 1
+  _AdListItems:
+  - _Group_id: 1
+    _Name: 204
+    _Reward_prefab: Popup_quickoffer
+    _Reward_id: 402
+    _Popup_prob: 0.1
+  - _Group_id: 1
+    _Name: 204
+    _Reward_prefab: Popup_quickoffer
+    _Reward_id: 102
+    _Popup_prob: 0.2
+  - _Group_id: 1
+    _Name: 204
+    _Reward_prefab: Popup_quickoffer
+    _Reward_id: 0
+    _Popup_prob: 0.7
